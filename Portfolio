@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yuvraj Kaushal | Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f9;
+      color: #333;
+    }
+    header {
+      background: #1a1a2e;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .project-card {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    }
+    footer {
+      text-align: center;
+      background: #1a1a2e;
+      color: white;
+      padding: 15px;
+      margin-top: 40px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 15px;
+      background: #0077ff;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+    .btn:hover {
+      background: #005bb5;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Yuvraj Kaushal</h1>
+    <p>Computer Science Student | Aspiring Software Developer</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I’m Yuvraj, a Computer Science student passionate about coding, problem-solving, and building software solutions. Currently pursuing M.Sc. in Computer Science. I enjoy working with Java, Python, HTML, and SQL.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>Project 1: Portfolio Website</h3>
+        <p>A responsive personal website to showcase my skills and projects.</p>
+        <a href="#" class="btn">View on GitHub</a>
+      </div>
+      <div class="project-card">
+        <h3>Project 2: Library Management System</h3>
+        <p>A Java + SQL project for managing books, students, and transactions.</p>
+        <a href="#" class="btn">View on GitHub</a>
+      </div>
+      <div class="project-card">
+        <h3>Project 3: Data Analysis with Python</h3>
+        <p>Analyzed datasets using Pandas and Matplotlib, generating insights and reports.</p>
+        <a href="#" class="btn">View on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <p>Languages: Java, Python, HTML, CSS, SQL</p>
+    <p>Tools: Git, GitHub, Excel, DSA</p>
+    <p>Soft Skills: Communication, Critical Thinking, Problem Solving</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:yuvraj@example.com">yuvraj@example.com</a></p>
+    <p>GitHub: <a href="https://github.com/YUVRAJS" target="_blank">github.com/YUVRAJS</a></p>
+    <p>LinkedIn: <a href="#" target="_blank">linkedin.com/in/yuvraj</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Yuvraj Kaushal | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
